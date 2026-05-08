@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-bebas: "Bebas Neue", cursive;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg: #0A0A0A;
+  --card: #141414;
+  --surface: #1C1C1C;
+  --border: #2A2A2A;
+  --amber: #F5A623;
+  --amber-dim: #C4841A;
+  --green: #22C55E;
+  --white: #F5F0E8;
+  --muted: #6B6B6B;
+  --red: #EF4444;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--white);
+  font-family: var(--font-sans);
+}
+
+.bebas {
+  font-family: var(--font-bebas);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Mobile frame for desktop */
+@media (min-width: 640px) {
+  .mobile-frame {
+    width: 390px;
+    height: 844px;
+    margin: 2rem auto;
+    border-radius: 40px;
+    border: 8px solid #1c1c1c;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.screen-container {
+  height: 100%;
+  width: 100%;
+  overflow-y: auto;
+  background-color: var(--bg);
+}
+
+/* Custom button styles */
+.btn-primary {
+  background-color: var(--amber);
+  color: #000;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+  background-color: var(--amber-dim);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ZinTaxi",
+  "description": "Plataforma de pagamentos digitais para táxis e candongueiros em Angola.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
